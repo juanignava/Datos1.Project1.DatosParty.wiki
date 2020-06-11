@@ -6,4 +6,4 @@ La idea del juego es de varios token que se mueven en un tablero que posee casil
 Algunas funciones especiales son los eventos que corresponden a diferentes ventajas o desventajas que puede tener el jugador justo después de caer en una casilla amarilla, también en cada ronda va aparecer una estrella en el teclado la cual el jugador la puede comprar con sus monedas. 
 Al final el juego se definen los resultados, dependiendo de la cantidad de monedas y estrellas, aunque cada estrella vale mucho más que una moneda, más de lo que le costó al usuario comprarla. 
 Una descripción más específica de todo lo que se hizo, se encuentra en la planificación y administración del proyecto disponible en el link de Jira adjuntado a este Wiki.
-[Planificación y administración del proyecto](https://nabo0310.atlassian.net/jira/software/projects/DATOS1/boards/4/roadmap)
+[Planificación y administración del proyecto](https://nabo0310.atlassian.net/jira/software/projects/DATOS1/boards/4/roadmap?shared=&atlOrigin=eyJpIjoiOTE2YjkwNThiOTcyNDBjN2EyNjM4NmE1ZTE4NTcwN2UiLCJwIjoiaiJ9)
