@@ -1,1 +1,1 @@
-![](https://nabo0310.atlassian.net/jira/software/projects/DATOS1/boards/4/roadmap?selectedIssue=DATOS1-33)
+[Diagrama de clases visto desde Jira](https://nabo0310.atlassian.net/jira/software/projects/DATOS1/boards/4/roadmap?selectedIssue=DATOS1-33)
